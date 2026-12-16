@@ -37,13 +37,20 @@
             font-size: 15px;
             color: #4b5563;
         }
-        ul {
+        ul, ol {
             padding-left: 20px;
         }
         .date {
             font-size: 14px;
             color: #6b7280;
             margin-bottom: 20px;
+        }
+        .highlight-box {
+            background-color: #f3f4f6;
+            border-left: 4px solid #2563eb;
+            padding: 14px 18px;
+            margin: 12px 0;
+            border-radius: 4px;
         }
     </style>
 </head>
@@ -58,23 +65,33 @@
         <p>You can use the basic features of Travel Expense Tracker without creating an account. However, if you choose to sign in or subscribe to premium features, we collect and process the following information:</p>
         <ul>
             <li><strong>Local Storage (Guest Mode):</strong> If you use the app without signing in, all expense records, categories, and trip details are stored locally on your device.</li>
-            <li><strong>Account Information:</strong> If you choose to sign in using your email address, we collect your email address and authentication credentials solely to manage your account, enable cloud backup/sync across devices, and verify your subscription status.</li>
-            <li><strong>Cloud Data Backup:</strong> When signed in, your travel expense records and trip data are securely transmitted and stored on our cloud servers so you can back up and restore your data.</li>
-            <li><strong>Subscription &amp; Purchase Information:</strong> Premium subscriptions are processed securely through Google Play Billing. We do not collect or store your credit card or banking details. We only receive purchase tokens and subscription status from Google Play to unlock premium features.</li>
+            <li><strong>Account Information (Google Sign-In):</strong> If you choose to sign in with your Google Account, we collect your name, email address, and authentication identifiers solely to manage your account, enable cloud backup/sync across devices, and verify your subscription status.</li>
+            <li><strong>Cloud Data Backup:</strong> When signed in, your travel expense records and trip data are securely transmitted and stored on our cloud database (Google Firebase Firestore) so you can back up and restore your data across devices.</li>
+            <li><strong>Subscription &amp; Purchase Information:</strong> Premium subscriptions are processed securely through Google Play Billing. We do not collect or store your credit card or banking details. We only receive purchase tokens and subscription status from Google Play to unlock premium features and remove advertisements.</li>
+            <li><strong>Advertising Data (Free Version):</strong> The free version of the app displays advertisements via Google AdMob, which may collect device identifiers (such as the Android Advertising ID) and basic interaction data to serve and measure ads. Upgrading to the Premium version removes all advertisements.</li>
         </ul>
 
         <h2>2. Third-Party Services</h2>
         <p>The app uses trusted third-party services that may collect information used to identify your device or process transactions:</p>
         <ul>
             <li>Google Play Services &amp; Google Play Billing</li>
-            <li>Cloud Authentication and Database Infrastructure (for account login and data synchronization)</li>
+            <li>Firebase Authentication &amp; Cloud Firestore (for account login and data synchronization)</li>
+            <li>Google AdMob (for displaying advertisements in the free version of the app)</li>
         </ul>
 
         <h2>3. Data Security</h2>
         <p>We value your trust in providing us your personal information and strive to use commercially acceptable means of protecting it. All data transmitted between the app and our cloud servers is encrypted in transit (HTTPS/TLS). However, remember that no method of transmission over the internet or electronic storage is 100% secure.</p>
 
         <h2>4. Data Retention and Account Deletion</h2>
-        <p>You can delete local data anytime by clearing the app's storage or uninstalling the application. If you have created an account and wish to delete your account and all associated cloud-synced expense records, you may request account deletion directly within the app settings or by contacting us via email below.</p>
+        <p>You can delete individual trip records directly inside the app, or remove all local data anytime by clearing the app's storage or uninstalling the application.</p>
+        <div class="highlight-box">
+            <p><strong>How to Request Account &amp; Cloud Data Deletion (Travel Expense Tracker by Dilmaz):</strong></p>
+            <ol>
+                <li>Send an email to <strong>testing050423@gmail.com</strong> from your registered email address with the subject line: <em>Account Deletion Request - Travel Expense Tracker</em>.</li>
+                <li>Include the email address linked to your Google Sign-In account in the message body.</li>
+                <li><strong>Data Deleted &amp; Retention:</strong> Upon verification, we will permanently delete your user profile, active device session records, and all cloud-synced travel expense records stored in Firebase Firestore within <strong>7 working days</strong>. No personal trip data is retained after deletion (except anonymized purchase records required by Google Play for financial compliance).</li>
+            </ol>
+        </div>
 
         <h2>5. Children's Privacy</h2>
         <p>Our Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.</p>
@@ -83,7 +100,7 @@
         <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes.</p>
 
         <h2>7. Contact Us</h2>
-        <p>If you have any questions, suggestions, or data deletion requests regarding our Privacy Policy, please contact us at: <strong>[testing050423@gmail.com]</strong>.</p>
+        <p>If you have any questions, suggestions, or data deletion requests regarding our Privacy Policy, please contact us at: <strong>testing050423@gmail.com</strong>.</p>
     </div>
 </body>
 </html>
