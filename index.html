@@ -8,100 +8,106 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: #333333;
             max-width: 800px;
             margin: 0 auto;
-            padding: 20px;
-            background-color: #f4f6f8;
+            padding: 24px 20px;
+            background-color: #f9fafb;
         }
         .container {
-            background: #ffffff;
-            padding: 35px 40px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            background-color: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
         }
         h1 {
-            color: #1a202c;
-            border-bottom: 2px solid #e2e8f0;
+            color: #111827;
+            font-size: 26px;
+            margin-bottom: 8px;
+            border-bottom: 2px solid #e5e7eb;
             padding-bottom: 12px;
-            margin-top: 0;
         }
         h2 {
-            color: #2d3748;
-            margin-top: 28px;
-            font-size: 1.25em;
+            color: #1f2937;
+            font-size: 19px;
+            margin-top: 24px;
+            margin-bottom: 8px;
         }
         p, li {
-            color: #4a5568;
-            font-size: 0.98em;
+            font-size: 15px;
+            color: #4b5563;
         }
-        ul {
+        ul, ol {
             padding-left: 20px;
         }
         li {
             margin-bottom: 8px;
         }
-        .contact-box {
-            background-color: #edf2f7;
-            padding: 15px 20px;
-            border-radius: 6px;
-            margin-top: 20px;
+        .date {
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 20px;
+        }
+        .highlight-box {
+            background-color: #f3f4f6;
+            border-left: 4px solid #2563eb;
+            padding: 14px 18px;
+            margin: 12px 0;
+            border-radius: 4px;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy</h1>
-        <p><strong>Effective Date:</strong> December 16, 2026</p>
+        <h1>Privacy Policy for Travel Expense Tracker</h1>
+        <p class="date"><strong>Effective Date:</strong> December 16, 2026</p>
 
-        <p>This Privacy Policy describes how <strong>Travel Expense Tracker</strong> ("we", "our", or "us") collects, uses, and protects your information when you use our mobile application.</p>
+        <p>Dilmaz ("we," "our," or "us") built the <strong>Travel Expense Tracker</strong> app as a freemium utility application. This page informs visitors regarding our policies with the collection, use, and disclosure of Personal Information when using our Service.</p>
 
-        <h2>1. Information We Collect</h2>
-        <p>To provide you with a seamless expense-tracking experience, we collect the following types of information:</p>
+        <h2>1. Information Collection and Use</h2>
+        <p>Travel Expense Tracker offers both a Guest Mode and a Registered Account Mode. Depending on how you use the application, we collect and process the following information:</p>
         <ul>
-            <li><strong>Google Account Information:</strong> You are required to sign in using your Gmail / Google Account to authenticate your identity, securely back up your travel expense data, and manage your premium subscription status. We collect your email address, name, and unique user ID provided by Google Sign-In.</li>
-            <li><strong>User-Generated Expense Data:</strong> Any travel budgets, expenses, categories, notes, and receipts you input into the app are stored and synced to your account.</li>
-            <li><strong>Device & Session Information:</strong> To enforce our single-device policy and prevent unauthorized account sharing, we collect basic device identifiers (such as a unique device ID or session token) to ensure your account is active on only one device at a time.</li>
+            <li><strong>Local Storage (Guest Mode - Free Features):</strong> You can use basic free features of the app without signing in. In Guest Mode, all expense records, categories, and trip details are stored strictly locally on your device and are not uploaded to our servers.</li>
+            <li><strong>Account Information (Mandatory Google Sign-In for Cloud &amp; Premium):</strong> Signing in with your Gmail / Google Account is required if you wish to back up/save your travel data to the cloud or purchase Premium features. We collect your name, email address, and authentication identifiers provided by Google Sign-In solely to manage your account, secure your data, and verify your Premium status.</li>
+            <li><strong>Cloud Data Backup:</strong> Once signed in with your Gmail account, your travel expense records and trip data are securely transmitted and stored on our cloud database (Google Firebase Firestore) so your records remain safely backed up.</li>
+            <li><strong>Device &amp; Session Information (Single-Device Policy):</strong> To enforce our single-device usage policy, we collect a unique device identifier and session token when you sign in. Each Gmail account can only be actively logged in and used on <strong>one device at a time</strong>.</li>
+            <li><strong>Subscription &amp; Purchase Information:</strong> Premium upgrades are processed securely through Google Play Billing (requires Google Sign-In). We do not collect or store your credit card or banking details. We only receive purchase tokens and subscription status from Google Play to unlock Premium features and remove advertisements.</li>
+            <li><strong>Advertising Data (Free Version):</strong> The free version of the app (both in Guest Mode and non-Premium signed-in accounts) displays advertisements via Google AdMob, which may collect device identifiers (such as the Android Advertising ID) and basic interaction data to serve and measure ads. Upgrading to the Premium version removes all advertisements.</li>
         </ul>
 
-        <h2>2. How We Use Your Information</h2>
-        <p>We use the collected information strictly for the following purposes:</p>
+        <h2>2. Single-Device Access Policy</h2>
+        <p>To maintain data integrity and prevent synchronization conflicts, <strong>one Gmail account is restricted to one active device at a time</strong>. If you sign in with the same Gmail account on a new device, your active session on the previous device will be terminated or restricted.</p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>The app uses trusted third-party services that may collect information used to identify your device or process transactions:</p>
         <ul>
-            <li>To save, sync, and restore your travel expense records across sessions.</li>
-            <li>To verify and unlock your purchased Premium features.</li>
-            <li>To enforce our security policy allowing only one active device login per account at any given time.</li>
-            <li>To display relevant advertisements to free-tier users.</li>
+            <li>Google Play Services &amp; Google Play Billing</li>
+            <li>Firebase Authentication &amp; Cloud Firestore (for Gmail login, single-device session management, and cloud data storage)</li>
+            <li>Google AdMob (for displaying advertisements in the free version of the app)</li>
         </ul>
 
-        <h2>3. Advertising (Free Version)</h2>
-        <p>The free version of <strong>Travel Expense Tracker</strong> is supported by third-party advertising networks (such as Google AdMob). These ad providers may collect and use non-personal device information, advertising IDs, and usage data to serve personalized or non-personalized ads. Users who upgrade to the Premium version will have advertisements removed.</p>
+        <h2>4. Data Security</h2>
+        <p>We value your trust in providing us your personal information and strive to use commercially acceptable means of protecting it. All data transmitted between the app and our cloud servers is encrypted in transit (HTTPS/TLS). However, remember that no method of transmission over the internet or electronic storage is 100% secure.</p>
 
-        <h2>4. In-App Purchases & Subscriptions</h2>
-        <p>All payments for Premium features are processed securely through the Google Play Store (or applicable app store). We do not collect, process, or store your credit card or banking details. We only receive confirmation of your purchase status to unlock Premium access on your account.</p>
-
-        <h2>5. Single-Device Policy</h2>
-        <p>To protect your data integrity and prevent sync conflicts, an account can only be actively logged in on <strong>one device at a time</strong>. Logging into a new device will automatically log out or restrict access on the previous device.</p>
-
-        <h2>6. Data Security & Retention</h2>
-        <p>We implement industry-standard security measures to protect your stored expense data and account credentials. Your data is retained as long as your account remains active. You may request the deletion of your account and all associated cloud data at any time by contacting us.</p>
-
-        <h2>7. Third-Party Services</h2>
-        <p>Our app relies on trusted third-party services that have their own Privacy Policies governing how they handle data:</p>
-        <ul>
-            <li>Google Play Services & Google Sign-In</li>
-            <li>Google AdMob (for advertisements)</li>
-            <li>Cloud Database & Authentication Providers (e.g., Firebase)</li>
-        </ul>
-
-        <h2>8. Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
-
-        <h2>9. Contact Us</h2>
-        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or data deletion, please contact us:</p>
-        <div class="contact-box">
-            <strong>App Name:</strong> Travel Expense Tracker<br>
-            <strong>Email:</strong> <a href="mailto:testing050423@gmail.com">testing050423@gmail.com</a>
+        <h2>5. Data Retention and Account Deletion</h2>
+        <p>For Guest Mode users, you can delete all local data anytime by clearing the app's storage or uninstalling the application. For signed-in users, you can delete individual trip records directly inside the app or request full cloud account deletion below:</p>
+        <div class="highlight-box">
+            <p><strong>How to Request Account &amp; Cloud Data Deletion (Travel Expense Tracker by Dilmaz):</strong></p>
+            <ol>
+                <li>Send an email to <strong>testing050423@gmail.com</strong> from your registered Gmail address with the subject line: <em>Account Deletion Request - Travel Expense Tracker</em>.</li>
+                <li>Include the email address linked to your Google Sign-In account in the message body.</li>
+                <li><strong>Data Deleted &amp; Retention:</strong> Upon verification, we will permanently delete your user profile, active device session records, and all cloud-synced travel expense records stored in Firebase Firestore within <strong>7 working days</strong>. No personal trip data is retained after deletion (except anonymized purchase records required by Google Play for financial compliance).</li>
+            </ol>
         </div>
+
+        <h2>6. Children's Privacy</h2>
+        <p>Our Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.</p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes.</p>
+
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions, suggestions, or data deletion requests regarding our Privacy Policy, please contact us at: <strong>testing050423@gmail.com</strong>.</p>
     </div>
 </body>
 </html>
