@@ -1,31 +1,98 @@
-    if (showPrivacyDialog) {
-        AlertDialog(
-            onDismissRequest = { showPrivacyDialog = false },
-            title = { Text(str(R.string.btn_privacy_policy)) },
-            text = {
-                Text(
-                    if (currentLanguage == "en") {
-                        "Homestay Malaysia complies with the Personal Data Protection Act (PDPA 2010):\n\n" +
-                            "1. Minimal Data Collection: We DO NOT collect National Registration Identity Card (NRIC/IC) numbers.\n" +
-                            "2. Location Access (GPS): Location permission is used solely on-device to calculate distances to nearby homestays and is never tracked in the background.\n" +
-                            "3. Owner Privacy & Digital Receipts: Owner details are kept private; only consented WhatsApp numbers are displayed. Booking receipts and touch signatures are stored securely for owner-customer reference.\n" +
-                            "4. Scam Report Evidence: Uploaded evidence and full report details are accessible only to authorized administrators. Public listings only display partially masked numbers after verification.\n" +
-                            "5. Right to Account Deletion: You may permanently delete your profile, receipts, and homestay listings anytime via Settings > Delete Account."
-                    } else {
-                        "Homestay Malaysia mematuhi Akta Perlindungan Data Peribadi (PDPA 2010):\n\n" +
-                            "1. Pengumpulan Data Minimum: Kami TIDAK mengumpul nombor Kad Pengenalan (IC).\n" +
-                            "2. Akses Lokasi (GPS): Kebenaran lokasi hanya digunakan pada peranti semasa carian untuk mengira jarak ke homestay berdekatan dan tidak dijejak di latar belakang.\n" +
-                            "3. Privasi Pemilik & Resit Digital: Maklumat peribadi pemilik dilindungi; hanya nombor WhatsApp yang dipersetujui dipaparkan. Rekod resit tempahan dan tandatangan digital disimpan secara selamat untuk rujukan pemilik dan pelancong.\n" +
-                            "4. Bukti Laporan Scam: Bukti gambar dan butiran penuh hanya boleh dilihat oleh pentadbir (admin). Senarai awam hanya menyiarkan nombor yang disembunyikan separa selepas semakan.\n" +
-                            "5. Hak Padam Akaun: Anda boleh memadam profil, rekod resit, dan senarai homestay anda bila-bila masa melalui Tetapan > Padam Akaun."
-                    },
-                    style = MaterialTheme.typography.bodySmall,
-                )
-            },
-            confirmButton = {
-                TextButton(onClick = { showPrivacyDialog = false }) {
-                    Text(str(R.string.btn_close))
-                }
-            },
-        )
-    }
+DASAR PRIVASI — CARI HOMESTAY MALAYSIA
+Tarikh Kuat Kuasa: 21 Disember 2026
+
+Dasar Privasi ini menerangkan bagaimana aplikasi Cari Homestay Malaysia ("Aplikasi") yang dibangunkan oleh [Nama Pembangun / Syarikat Anda] ("kami") mengumpul, menggunakan, dan melindungi maklumat peribadi anda.
+
+1. Maklumat yang Kami Kumpul
+Kami hanya mengumpul maklumat yang diperlukan untuk mengendalikan fungsi utama Aplikasi:
+
+Maklumat Akaun (Google Sign-In): Nama, alamat emel, dan ID pengguna unik (User ID) melalui Firebase Authentication apabila anda log masuk untuk mendaftar homestay, membuat resit, atau menghantar laporan.
+
+Maklumat Profil & Hubungan: Nombor telefon (termasuk nombor WhatsApp pemilik homestay) dan pilihan bahasa.
+
+Maklumat Lokasi: Lokasi peranti anda (jika dibenarkan) digunakan semata-mata untuk mencari homestay berhampiran. Bagi pemilik homestay, alamat dan koordinat lokasi homestay disimpan untuk paparan carian awam.
+
+Kandungan Dijana Pengguna: Maklumat serta gambar homestay yang didaftarkan, rekod resit tempahan (termasuk nama/telefon tetamu dan tandatangan digital), laporan homestay scam (nama homestay dan nombor telefon yang dilaporkan), serta permohonan bantahan (dispute).
+
+Data Diagnostik & Statistik Asas: Kiraan pemasangan aplikasi secara agregat tanpa pengenalan peribadi.
+
+2. Tujuan Penggunaan Maklumat
+Maklumat anda digunakan untuk:
+
+Mengesahkan identiti pengguna dan mengurus akaun anda.
+
+Memaparkan senarai homestay aktif serta membolehkan carian mengikut lokasi.
+
+Menjana dan menyimpan rekod resit bagi pemilik homestay.
+
+Mengurus sistem Lapor Homestay Scam dan Senarai Homestay Scam bagi keselamatan komuniti pengguna. Untuk tujuan privasi, nombor telefon yang dipaparkan dalam senarai awam disamarkan (masked) manakala padanan carian diproses menggunakan nilai cincangan kriptografi (SHA-256 hash).
+
+3. Perkongsian Data & Pihak Ketiga
+Kami tidak menjual data peribadi anda kepada mana-mana pihak ketiga dan Aplikasi ini tidak memaparkan iklan pada masa ini. Aplikasi menggunakan perkhidmatan Google Firebase (Firebase Authentication dan Cloud Firestore) untuk pengesahan log masuk dan penyimpanan pangkalan data awan yang disulitkan semasa penghantaran (encrypted in transit).
+
+4. Keselamatan & Penyimpanan Data
+Semua data dihantar melalui sambungan selamat (HTTPS/TLS) dan dilindungi oleh peraturan keselamatan pangkalan data (Firestore Security Rules). Data disimpan selagi akaun anda aktif atau selagi diperlukan untuk tujuan keselamatan dan semakan pentadbir.
+
+5. Hak Anda & Cara Memadam Akaun (Account Deletion)
+Anda mempunyai hak untuk memadam akaun dan data berkaitan pada bila-bila masa melalui dua cara:
+
+Di dalam Aplikasi: Log masuk ke Aplikasi → pergi ke menu Tetapan (Settings) → pilih Padam Akaun. Tindakan ini akan memadam profil pengguna (users) dan semua senarai homestay milik anda secara kekal.
+
+Melalui Emel: Hantar permohonan ke [Emel Rasmi Pembangun Anda] dengan tajuk "Permohonan Padam Akaun — Cari Homestay Malaysia" berserta alamat emel Google yang didaftarkan. Permohonan anda akan diproses dalam tempoh 7 hari bekerja.
+
+(Nota: Rekod laporan scam atau bantahan yang telah diserahkan bagi tujuan keselamatan komuniti mungkin dikekalkan secara tanpa nama untuk semakan pentadbir).
+
+6. Perubahan Dasar Privasi
+Kami boleh mengemas kini Dasar Privasi ini dari semasa ke semasa. Sebarang perubahan akan dipaparkan di halaman ini dengan tarikh kuat kuasa yang dikemas kini.
+
+7. Hubungi Kami
+Jika anda mempunyai sebarang pertanyaan mengenai Dasar Privasi ini, sila hubungi kami di:
+
+Emel: [dilmazmotion@gmail.com]
+
+PRIVACY POLICY — CARI HOMESTAY MALAYSIA
+
+Effective Date: December 21, 2026
+
+This Privacy Policy explains how Cari Homestay Malaysia ("the App"), developed by [Your Developer / Company Name] ("we", "us"), collects, uses, and protects your information.
+
+1. Information We Collect
+
+Account Information (Google Sign-In): Name, email address, and unique User ID via Firebase Authentication when you sign in to register a homestay, generate receipts, or submit scam reports.
+
+Contact & Profile Information: Phone number (including homestay owner WhatsApp numbers) and language preferences.
+
+Location Data: Device location (when permitted) is used solely to find nearby homestays. For homestay owners, the property address and coordinates are stored for public search listings.
+
+User-Generated Content: Homestay listing details and photos, booking receipts (guest name/phone and digital signatures), scam reports (homestay name and reported phone number), and dispute submissions.
+
+Basic App Statistics: Aggregated install counts with no personally identifiable information.
+
+2. How We Use Your Information
+
+To authenticate users and manage accounts.
+
+To display active homestay listings and enable location-based searches.
+
+To allow homestay owners to create and manage booking receipts.
+
+To operate the community Scam Report and Scam List features. For privacy, publicly displayed phone numbers are masked, while search matching uses cryptographic SHA-256 hashing.
+
+3. Data Sharing & Third-Party Services
+We do not sell your personal data, and the App currently displays no advertisements. We use Google Firebase (Firebase Authentication and Cloud Firestore) strictly for user authentication and encrypted cloud storage.
+
+4. Data Security
+All data is encrypted in transit via HTTPS/TLS and protected by strict Cloud Firestore Security Rules.
+
+5. Account & Data Deletion
+You may permanently delete your account and associated data at any time:
+
+In-App: Sign in to the App → go to Settings → select Delete Account. This permanently deletes your user profile and all homestay listings under your account.
+
+Via Email: Send a deletion request to [Your Support Email] with the subject "Account Deletion Request — Cari Homestay Malaysia" and your registered Google email address. Requests are processed within 7 working days.
+
+Note: Previously submitted scam reports or dispute records may be retained in anonymized form for community safety and administrative review.
+
+6. Contact Us
+
+For any privacy inquiries, contact us at: [dilmazmotion@gmail.com]
