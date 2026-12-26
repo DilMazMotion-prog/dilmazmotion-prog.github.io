@@ -92,27 +92,38 @@
     <h1>Privacy Policy for My Travelog (Cost &amp; Itinerary)</h1>
     <div class="meta">
       <strong>Developer:</strong> DilMaz Motion<br />
-      <strong>Effective Date:</strong> December 24, 2026
+      <strong>Effective Date:</strong> December 26, 2026
     </div>
 
     <p>
       Thank you for using <strong>My Travelog (Cost &amp; Itinerary)</strong>, developed by
       <strong>DilMaz Motion</strong> ("we," "our," or "us"). This Privacy Policy explains how your
-      information is collected, used, stored, and deleted when you use the My Travelog (Cost &amp; Itinerary)
+      information is collected, used, stored, backed up, and deleted when you use the My Travelog (Cost &amp; Itinerary)
       mobile application.
     </p>
 
-    <h2>1. Information We Collect</h2>
+    <h2>1. Information We Collect &amp; How It Is Stored</h2>
     <ul>
       <li>
-        <strong>Account Information (Optional):</strong> You can use My Travelog (Cost &amp; Itinerary) offline as a guest
-        without creating an account. If you choose to sign in using Google Sign-In to enable cloud backup, we receive your
-        basic Google profile information (name, email address, and unique user ID) via <strong>Firebase Authentication</strong>.
+        <strong>Offline-First Local Storage:</strong> You can use My Travelog (Cost &amp; Itinerary) completely offline as a guest
+        without creating an account. All trip details, trip tags, expenses, itineraries, currency selections,
+        <strong>Packing Checklists</strong>, <strong>Travel Notes</strong>, and <strong>Booking Vault</strong> documents
+        (such as PDF flight tickets, hotel vouchers, and receipt images you attach) are stored locally in private storage on your device.
       </li>
       <li>
-        <strong>Travel &amp; Itinerary Data:</strong> Trip dates, destinations, routes, expenses, and currency selections you
-        enter are stored locally on your device. If you enable cloud backup, this data is securely synced to
-        <strong>Google Cloud Firestore</strong> under your authenticated account so you can restore it across devices.
+        <strong>Google Sign-In &amp; Google Drive Backup (Optional):</strong> If you choose to sign in with Google to enable
+        cloud backup, we access your basic Google profile information (name and email address) to display your account status,
+        and request permission to access Google Drive using the limited <code>drive.file</code> scope.
+        When you back up your data, the app creates a visible folder named <strong>"My Travelog Backup"</strong> in your own
+        Google Drive to store your backup file (<code>my_travelog_backup.json</code>) and your Booking Vault documents.
+        <strong>We do not store your travel logs, notes, or Booking Vault documents on our own servers.</strong>
+      </li>
+      <li>
+        <strong>Google API Services User Data Policy:</strong> My Travelog (Cost &amp; Itinerary)’s use of information received
+        from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. The app only accesses the specific folder and files it creates in your Google Drive
+        and never reads, modifies, or deletes your other Drive files.
       </li>
       <li>
         <strong>Location &amp; Map Queries:</strong> When you search for destinations or calculate route distances, place
@@ -141,7 +152,7 @@
     <p>
       My Travelog (Cost &amp; Itinerary) offers an optional <strong>Monthly Premium Subscription</strong> (currently RM2.00 / month,
       or local currency equivalent as displayed in the Google Play Store) to unlock ad-free usage, advanced itinerary stops,
-      viral route highlights, Currency Converter, and PDF/receipt export.
+      viral route highlights, Currency Converter, PDF/receipt export, custom Packing Checklist templates, and Booking Vault.
     </p>
     <ul>
       <li>All payments and recurring subscription renewals are processed securely by <strong>Google Play Billing</strong>.</li>
@@ -151,37 +162,42 @@
 
     <h2>4. Data Security</h2>
     <p>
-      All data transmitted between your device and our cloud services (Firebase Authentication and Google Cloud Firestore)
-      is encrypted in transit using industry-standard HTTPS/TLS protocols.
+      All data transmitted between your device and Google services (Google Sign-In and Google Drive API)
+      is encrypted in transit using industry-standard HTTPS/TLS protocols. Local Booking Vault files are stored within
+      the app's private internal storage on your device.
     </p>
 
     <h2>5. Data Retention, Account Deletion &amp; Data Deletion</h2>
     <ul>
-      <li><strong>Local Data:</strong> Trip data stored locally on your device remains there until you manually delete it within the app or uninstall My Travelog (Cost &amp; Itinerary).</li>
-      <li><strong>Cloud Data:</strong> Cloud-synced data is retained while your account remains active.</li>
+      <li><strong>Local Data:</strong> Trip data, notes, packing checklists, and Booking Vault files stored on your device remain there until you delete them in the app or uninstall My Travelog (Cost &amp; Itinerary).</li>
+      <li><strong>Google Drive Backups:</strong> Backup files stored in your <strong>"My Travelog Backup"</strong> folder remain under your full control in your personal Google Drive until you delete them.</li>
     </ul>
 
     <div class="box" id="account-deletion">
-      <h3>How to Delete Your Account (Account Deletion)</h3>
+      <h3>How to Delete Your Account &amp; Revoke Access (Account Deletion)</h3>
       <p>
-        If you signed in with Google Sign-In on <strong>My Travelog (Cost &amp; Itinerary)</strong> (by <strong>DilMaz Motion</strong>)
-        and wish to permanently delete your account and all associated cloud data:
+        Because your backups are stored in your own Google Drive rather than on DilMaz Motion’s servers, you can disconnect
+        your account and remove all data at any time:
       </p>
       <ol>
         <li>
-          Send an email to <a href="mailto:dilmazmotion@gmail.com?subject=Account%20Deletion%20Request%20-%20My%20Travelog">dilmazmotion@gmail.com</a>
-          from your registered email address with the subject line: <strong>"Account Deletion Request – My Travelog"</strong>.
+          <strong>Sign Out &amp; Revoke Google Access:</strong> Sign out inside the app, and optionally revoke app permissions
+          via your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-Party Connections</a> page.
         </li>
         <li>
-          <strong>What is Deleted:</strong> Your Firebase Authentication profile (name, email address, and user ID) and all
-          synced travel logs, itineraries, and expenses stored in Google Cloud Firestore will be permanently deleted within
-          <strong>7 business days</strong>.
+          <strong>Delete Cloud Backup:</strong> Open your Google Drive and delete the <strong>"My Travelog Backup"</strong> folder.
         </li>
         <li>
-          <strong>What is Retained:</strong> We do not retain any personal profile or trip data after deletion. However,
-          subscription and billing transaction records are managed and retained by Google Play in accordance with Google’s
+          <strong>Email Request (Optional):</strong> If you also wish to request removal of any associated Firebase Authentication
+          sign-in record, email <a href="mailto:dilmazmotion@gmail.com?subject=Account%20Deletion%20Request%20-%20My%20Travelog">dilmazmotion@gmail.com</a>
+          from your registered email address with the subject line <strong>"Account Deletion Request – My Travelog"</strong>.
+          Requests are processed within <strong>7 business days</strong>.
+        </li>
+        <li>
+          <strong>What is Retained:</strong> We do not retain any personal profile, trip data, or documents after deletion.
+          Subscription and billing transaction records are managed and retained by Google Play in accordance with Google’s
           policies and applicable legal or tax requirements. Please cancel any active subscription in Google Play Store before
-          requesting account deletion.
+          uninstalling or requesting deletion.
         </li>
       </ol>
     </div>
@@ -189,18 +205,17 @@
     <div class="box" id="data-deletion">
       <h3>How to Delete Specific Data Without Deleting Your Account (Data Deletion)</h3>
       <p>
-        If you want to delete specific trips, itineraries, or expenses without deleting your account:
+        If you want to delete specific trips, expenses, itineraries, packing items, notes, or Booking Vault documents without
+        disconnecting your Google account:
       </p>
       <ul>
         <li>
-          <strong>In-App:</strong> Delete individual trips or entries directly inside My Travelog (Cost &amp; Itinerary).
-          Changes will automatically sync with your cloud backup.
+          <strong>In-App:</strong> Delete individual trips, entries, notes, or vault documents directly inside My Travelog (Cost &amp; Itinerary),
+          then run a new backup to update your Google Drive folder.
         </li>
         <li>
-          <strong>Via Email:</strong> Email
-          <a href="mailto:dilmazmotion@gmail.com?subject=Data%20Deletion%20Request%20-%20My%20Travelog">dilmazmotion@gmail.com</a>
-          with the subject line <strong>"Data Deletion Request – My Travelog"</strong> and specify which cloud-synced
-          data you want removed. Requests are processed within <strong>7 business days</strong>.
+          <strong>In Google Drive:</strong> You may also directly delete specific PDF/image files inside the
+          <strong>"My Travelog Backup/Booking Vault"</strong> folder in your Google Drive at any time.
         </li>
       </ul>
     </div>
@@ -220,7 +235,7 @@
 
     <h2>8. Contact Us</h2>
     <p>
-      If you have any questions, privacy concerns, or account/data deletion requests regarding
+      If you have any questions, privacy concerns, or deletion requests regarding
       <strong>My Travelog (Cost &amp; Itinerary)</strong>, please contact <strong>DilMaz Motion</strong> at:<br />
       <strong>Email:</strong> <a href="mailto:dilmazmotion@gmail.com">dilmazmotion@gmail.com</a>
     </p>
