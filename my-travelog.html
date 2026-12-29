@@ -1,314 +1,111 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – My Travelog (Cost &amp; Itinerary)</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --accent: #0f766e;
-      --border: #e2e8f0;
-      --highlight-bg: #f0fdfa;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 24px 16px 48px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-    main {
-      max-width: 820px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 32px 28px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
-    }
-    h1 {
-      margin-top: 0;
-      font-size: 1.85rem;
-      color: #0f172a;
-      line-height: 1.25;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 24px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-    }
-    h2 {
-      margin-top: 28px;
-      font-size: 1.25rem;
-      color: var(--accent);
-      scroll-margin-top: 20px;
-    }
-    h3 {
-      margin-top: 18px;
-      font-size: 1.05rem;
-      color: #0f172a;
-      scroll-margin-top: 20px;
-    }
-    ul, ol {
-      padding-left: 22px;
-    }
-    li {
-      margin-bottom: 8px;
-    }
-    a {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-    .box {
-      background: var(--highlight-bg);
-      border-left: 4px solid var(--accent);
-      padding: 16px 18px;
-      border-radius: 6px;
-      margin: 16px 0;
-    }
-    code {
-      background: #e2e8f0;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-size: 0.9em;
-    }
-    footer {
-      margin-top: 36px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    @media (max-width: 600px) {
-      main { padding: 22px 18px; }
-      h1 { font-size: 1.5rem; }
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>Privacy Policy for My Travelog (Cost &amp; Itinerary)</h1>
-    <div class="meta">
-      <strong>Developer:</strong> DilMaz Motion<br />
-      <strong>Effective Date:</strong> December 27, 2026
-    </div>
+# My Travelog: Privacy Policy / Dasar Privasi
 
-    <p>
-      Thank you for using <strong>My Travelog (Cost &amp; Itinerary)</strong>, developed by
-      <strong>DilMaz Motion</strong> ("we," "our," or "us"). This Privacy Policy explains how your
-      information is collected, used, stored, backed up, and deleted when you use the
-      My Travelog (Cost &amp; Itinerary) mobile application.
-    </p>
+[English](#english) · [Bahasa Melayu](#bahasa-melayu) · [Delete account](#delete-account) · [Padam akaun](#padam-akaun)
 
-    <h2>1. Information We Collect &amp; How It Is Stored</h2>
-    <p>
-      My Travelog is built with an <strong>offline-first architecture</strong>. Your travel records
-      are stored locally on your device, and we do <strong>not</strong> store your trips, expenses,
-      itineraries, notes, or attached booking documents on DilMaz Motion's servers or Cloud Firestore.
-    </p>
-    <ul>
-      <li>
-        <strong>Account Information (Optional):</strong> You can use My Travelog offline as a guest
-        without signing in. If you choose to sign in using Google Sign-In to enable Google Drive Backup,
-        we receive basic Google profile information (such as your name, email address, and account
-        identifier) solely to display your signed-in account and authorize backups to your own Google Drive.
-      </li>
-      <li>
-        <strong>Travel, Itinerary &amp; Prep Data (Stored Locally):</strong> Trip details, dates,
-        destinations, trip tags, routes, expenses (costs), packing checklists, and travel notes you
-        enter are stored in your device's local database.
-      </li>
-      <li>
-        <strong>Booking Vault Files (Stored Locally):</strong> When you attach PDF tickets, hotel
-        vouchers, or receipt images using Android's system file picker (<code>ACTION_OPEN_DOCUMENT</code>),
-        copies are saved inside the app's private internal storage on your device for offline access.
-        We do not request broad access to your device's photo gallery or other unrelated files.
-      </li>
-      <li>
-        <strong>Location &amp; Place Search Queries:</strong> When you search for cities, hotels,
-        attractions, or nearby route suggestions (such as Epic, Viral, or Hidden Places), your search
-        query and relevant coordinates may be sent to third-party mapping/geocoding services
-        (such as OpenStreetMap-based Photon and Nominatim services) to retrieve place names, distances,
-        and route estimates. Airport IATA lookup and offline fallbacks work locally. We do not track
-        or collect your continuous background GPS location.
-      </li>
-      <li>
-        <strong>Device &amp; Diagnostic Data:</strong> Third-party SDKs integrated into the app
-        (such as Google AdMob and Google Play services) may collect device identifiers (e.g., Android
-        Advertising ID), IP address, and basic crash or diagnostic data to deliver ads and maintain
-        app stability.
-      </li>
-    </ul>
+---
 
-    <h2>2. Google Drive Backup &amp; API Limited Use Disclosure</h2>
-    <p>
-      If you optionally sign in with Google and enable <strong>Google Drive Backup</strong>, My Travelog
-      uses the restricted-scope alternative <code>https://www.googleapis.com/auth/drive.file</code>
-      to back up and restore your data directly inside <strong>your own Google Drive account</strong>:
-    </p>
-    <ul>
-      <li>
-        <strong>Visible Folder Structure:</strong> The app creates and accesses only the folder it
-        creates named <code>My Travelog Backup</code>, which contains <code>my_travelog_backup.json</code>
-        (trips, costs, itineraries, packing checklists, notes, and document metadata) and
-        <code>Booking Vault/&lt;Trip Name&gt;/</code> (your backed-up PDF tickets, vouchers, and receipts).
-      </li>
-      <li>
-        <strong>No Access to Other Drive Files:</strong> Because the app uses only the
-        <code>drive.file</code> scope, it cannot read, view, modify, or delete any other files or
-        folders in your Google Drive that were not created by My Travelog.
-      </li>
-      <li>
-        <strong>Limited Use Compliance:</strong> My Travelog's use and transfer of information received
-        from Google APIs will adhere to the
-        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
-        including the Limited Use requirements. We never sell Google Drive data, never use it for
-        serving advertisements, and never share it with third parties outside providing backup and
-        restore functionality at your request.
-      </li>
-    </ul>
+<a id="english"></a>
 
-    <h2>3. Advertising (Google AdMob)</h2>
-    <p>
-      The free version of My Travelog (Cost &amp; Itinerary) displays banner advertisements provided by
-      <strong>Google AdMob</strong>. Google AdMob may collect and use device identifiers (such as the
-      Android Advertising ID) and diagnostic data to serve and measure ads in accordance with
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a>
-      and
-      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Partner Apps</a>.
-      You can remove all ads by subscribing to the Premium Plan.
-    </p>
+## Privacy Policy (English)
 
-    <h2>4. Subscriptions &amp; Payments (Google Play Billing)</h2>
-    <p>
-      My Travelog (Cost &amp; Itinerary) offers an optional <strong>Monthly Premium Subscription</strong>
-      (currently RM2.00 / month, or local currency equivalent as displayed in the Google Play Store)
-      to unlock ad-free usage, unlimited itinerary stops (Place 4 and beyond), custom reusable packing
-      templates, unlimited Booking Vault document attachments, Currency Converter, and PDF/summary export.
-    </p>
-    <ul>
-      <li>All payments and recurring subscription renewals are processed securely by <strong>Google Play Billing</strong>.</li>
-      <li>We do not collect, store, or have access to your credit card, e-wallet, or bank account details.</li>
-      <li>You may manage or cancel your subscription at any time through your Google Play Store account settings.</li>
-    </ul>
+Effective date: 29 December 2026
 
-    <h2>5. Data Security</h2>
-    <p>
-      All communication between your device and Google Drive Backup, Google Sign-In, Google Play Billing,
-      and mapping/search services is encrypted in transit using industry-standard HTTPS/TLS protocols.
-      Local Booking Vault attachments are kept inside Android's sandboxed app internal storage and are
-      opened securely using <code>FileProvider</code> with temporary read permissions only.
-    </p>
+My Travelog (com.dilmaz.travelexpensetracker) is a travel cost and itinerary app by Dilmaz Motion. This policy explains what data the app handles and the choices you have.
 
-    <h2>6. Data Retention, Account Deletion &amp; Data Deletion</h2>
-    <ul>
-      <li>
-        <strong>Local Device Data:</strong> All trips, costs, itineraries, checklists, notes, and
-        Booking Vault attachments remain on your device until you delete them in-app, clear app storage,
-        or uninstall My Travelog (Cost &amp; Itinerary).
-      </li>
-      <li>
-        <strong>Google Drive Backup Data:</strong> Backups remain inside your personal Google Drive
-        (<code>My Travelog Backup</code> folder) under your full control until you delete them.
-      </li>
-    </ul>
+### Data the app handles
 
-    <div class="box" id="account-deletion">
-      <h3>How to Disconnect Your Account &amp; Delete All Data (Account Deletion)</h3>
-      <p>
-        Because My Travelog (Cost &amp; Itinerary) (by <strong>DilMaz Motion</strong>) does not store
-        your travel records on our own cloud database, you can remove your data directly at any time:
-      </p>
-      <ol>
-        <li>
-          <strong>Remove Google Drive Backup:</strong> Open Google Drive and delete the
-          <code>My Travelog Backup</code> folder (and empty Trash if you want immediate permanent removal).
-        </li>
-        <li>
-          <strong>Revoke Google Access:</strong> Visit your Google Account settings
-          (<em>Security &gt; Third-party apps &amp; services</em>) and remove access for
-          <strong>My Travelog</strong>.
-        </li>
-        <li>
-          <strong>Remove Local Data:</strong> Sign out inside the app's Profile screen and uninstall
-          My Travelog (or clear app storage in Android Settings).
-        </li>
-        <li>
-          <strong>Request Removal of Any Sign-In Profile Record via Email (Optional):</strong>
-          If you signed in with Google and would like us to verify or delete any authentication record
-          associated with your account, email
-          <a href="mailto:dilmazmotion@gmail.com?subject=Account%20Deletion%20Request%20-%20My%20Travelog">dilmazmotion@gmail.com</a>
-          from your registered email address with the subject line
-          <strong>"Account Deletion Request – My Travelog"</strong>. Requests are processed within
-          <strong>7 business days</strong>.
-        </li>
-        <li>
-          <strong>What is Retained:</strong> DilMaz Motion does not retain your personal profile,
-          trips, or documents after deletion. Subscription and billing transaction records are managed
-          and retained by Google Play in accordance with Google's policies and applicable tax/legal
-          requirements. Please cancel any active subscription in the Google Play Store beforehand.
-        </li>
-      </ol>
-    </div>
+| Data | When | Where it goes |
+| --- | --- | --- |
+| Name, email address, profile photo | Only if you sign in with Google | Google Firebase Authentication |
+| Trips, costs, itineraries, checklists, notes, uploaded documents | When you add them | Stored on your device |
+| A backup copy of that travel content | Only when you run a backup | Your own Google Drive |
+| Place names, route and currency requests | When you use those features | The map, place-search or exchange-rate service that answers them |
+| Subscription status | If you subscribe | Google Play. The app does not receive your card details |
 
-    <div class="box" id="data-deletion">
-      <h3>How to Delete Specific Data Without Disconnecting Your Account (Data Deletion)</h3>
-      <p>
-        If you want to delete specific trips, expenses, itineraries, packing items, notes, or Booking
-        Vault files without removing your account:
-      </p>
-      <ul>
-        <li>
-          <strong>In-App:</strong> Delete individual trips, items, notes, or Booking Vault documents
-          directly inside My Travelog (Cost &amp; Itinerary). Deleting a Booking Vault document also
-          removes its local copy from app internal storage.
-        </li>
-        <li>
-          <strong>In Google Drive:</strong> Run a new Backup after deleting local items (or delete
-          specific files directly inside <code>My Travelog Backup/Booking Vault/</code> in Google Drive).
-        </li>
-        <li>
-          <strong>Assistance via Email:</strong> Email
-          <a href="mailto:dilmazmotion@gmail.com?subject=Data%20Deletion%20Request%20-%20My%20Travelog">dilmazmotion@gmail.com</a>
-          with the subject line <strong>"Data Deletion Request – My Travelog"</strong> if you need help
-          removing any remaining account-related data. Requests are processed within
-          <strong>7 business days</strong>.
-        </li>
-      </ul>
-    </div>
+We use this data only to provide the app’s features. We do not sell personal data or use it for advertising.
 
-    <h2>7. Children's Privacy</h2>
-    <p>
-      My Travelog (Cost &amp; Itinerary) is a general travel utility app and is not directed at children
-      under the age of 13. We do not knowingly collect personal information from children under 13.
-      If you believe a child has provided us with personal data, please contact us so we can promptly
-      address and delete it.
-    </p>
+### Google Drive access
 
-    <h2>8. Changes to This Privacy Policy</h2>
-    <p>
-      We may update this Privacy Policy from time to time to reflect app updates or legal requirements.
-      Any changes will be posted on this page with an updated Effective Date.
-    </p>
+The app requests the drive.file permission. It can access only files that it creates or that you open with it, not the rest of your Drive. Backups are saved in the folder “My Travelog Backup”. We do not run a server that receives your travel content. The app does not add its own encryption to backup files, so anyone who can access your Google account can open them.
 
-    <h2>9. Contact Us</h2>
-    <p>
-      If you have any questions, privacy concerns, or account/data deletion requests regarding
-      <strong>My Travelog (Cost &amp; Itinerary)</strong>, please contact <strong>DilMaz Motion</strong> at:<br />
-      <strong>Email:</strong> <a href="mailto:dilmazmotion@gmail.com">dilmazmotion@gmail.com</a>
-    </p>
+My Travelog’s use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
-    <footer>
-      &copy; 2026 DilMaz Motion. All rights reserved.
-    </footer>
-  </main>
-</body>
-</html>
+### Sharing and security
+
+Data is processed by Google (Firebase Authentication, Drive and Play) and by the map and exchange-rate services you use, which may be outside Malaysia. If you share a summary or PDF, it goes to the recipient you choose. We may disclose data when the law requires it. Data is sent over encrypted connections, but no system is completely secure.
+
+### Retention and deletion
+
+- Data on your device stays until you delete it, clear the app storage or uninstall the app.
+- Drive backups stay until you delete them from Google Drive. Uninstalling the app does not remove them.
+- Your sign-in account stays until it is deleted.
+
+<a id="delete-account"></a>
+
+### Delete your account and data
+
+In the app, go to Profile > Manage Account > Delete Account. You can also email dilmazmotion@gmail.com from your sign-in address with the subject “Delete My Travelog account”. We will delete the account within 30 days. To remove your backup, delete the “My Travelog Backup” folder in Google Drive. Deleting your account does not cancel a subscription. Cancel it in Google Play > Subscriptions.
+
+### Your choices and rights
+
+Signing in is voluntary. Without it you can still use the app as a guest, but you cannot back up to Google Drive. You may ask to access or correct your personal data, limit its processing or withdraw consent, including under the Personal Data Protection Act 2010, by emailing us. The data comes from you and from your Google account.
+
+The app does not ask for sensitive personal data. Documents you choose to upload may contain it. The app is not directed at children under 13.
+
+### Contact and changes
+
+Dilmaz Motion, dilmazmotion@gmail.com. We will post any changes on this page with a new effective date.
+
+---
+
+<a id="bahasa-melayu"></a>
+
+## Dasar Privasi (Bahasa Melayu)
+
+Tarikh berkuat kuasa: 29 Disember 2026
+
+My Travelog (com.dilmaz.travelexpensetracker) ialah app kos dan itinerari perjalanan oleh Dilmaz Motion. Dasar ini menerangkan data yang dikendalikan oleh app dan pilihan anda.
+
+### Data yang dikendalikan
+
+| Data | Bila | Ke mana ia pergi |
+| --- | --- | --- |
+| Nama, alamat e-mel, gambar profil | Hanya jika anda log masuk dengan Google | Google Firebase Authentication |
+| Trip, kos, itinerari, senarai semak, nota, dokumen yang dimuat naik | Apabila anda menambahnya | Disimpan dalam peranti anda |
+| Salinan sandaran kandungan perjalanan | Hanya apabila anda membuat sandaran | Google Drive anda sendiri |
+| Nama tempat, permintaan laluan dan mata wang | Apabila anda guna ciri tersebut | Perkhidmatan peta, carian tempat atau kadar pertukaran yang menjawabnya |
+| Status langganan | Jika anda melanggan | Google Play. App tidak menerima butiran kad anda |
+
+Kami menggunakan data ini hanya untuk menyediakan ciri app. Kami tidak menjual data peribadi atau menggunakannya untuk pengiklanan.
+
+### Akses Google Drive
+
+App meminta kebenaran drive.file. Ia hanya boleh mengakses fail yang diciptanya atau yang anda buka dengannya, bukan seluruh Drive anda. Sandaran disimpan dalam folder “My Travelog Backup”. Kami tidak mengendalikan pelayan yang menerima kandungan perjalanan anda. App tidak menambah penyulitan sendiri pada fail sandaran, jadi sesiapa yang boleh mengakses akaun Google anda boleh membukanya.
+
+Penggunaan dan pemindahan maklumat yang diterima daripada Google API oleh My Travelog mematuhi [Dasar Data Pengguna Perkhidmatan Google API](https://developers.google.com/terms/api-services-user-data-policy), termasuk keperluan Penggunaan Terhad.
+
+### Perkongsian dan keselamatan
+
+Data diproses oleh Google (Firebase Authentication, Drive dan Play) serta perkhidmatan peta dan kadar pertukaran yang anda guna, yang mungkin berada di luar Malaysia. Jika anda berkongsi ringkasan atau PDF, ia dihantar kepada penerima pilihan anda. Kami mungkin mendedahkan data apabila dikehendaki undang-undang. Data dihantar melalui sambungan yang disulitkan, tetapi tiada sistem yang selamat sepenuhnya.
+
+### Penyimpanan dan pemadaman
+
+- Data dalam peranti kekal sehingga anda memadamnya, mengosongkan storan app atau menyahpasang app.
+- Sandaran Drive kekal sehingga anda memadamnya daripada Google Drive. Menyahpasang app tidak memadamnya.
+- Akaun log masuk anda kekal sehingga ia dipadam.
+
+<a id="padam-akaun"></a>
+
+### Padam akaun dan data anda
+
+Dalam app, pergi ke Profile > Manage Account > Delete Account. Anda juga boleh menghantar e-mel ke dilmazmotion@gmail.com daripada alamat log masuk anda dengan tajuk “Delete My Travelog account”. Kami akan memadam akaun dalam tempoh 30 hari. Untuk membuang sandaran, padam folder “My Travelog Backup” di Google Drive. Memadam akaun tidak membatalkan langganan. Batalkannya di Google Play > Langganan.
+
+### Pilihan dan hak anda
+
+Log masuk adalah secara sukarela. Tanpanya anda masih boleh guna app sebagai tetamu, tetapi tidak boleh membuat sandaran ke Google Drive. Anda boleh meminta untuk mengakses atau membetulkan data peribadi, mengehadkan pemprosesannya atau menarik balik persetujuan, termasuk di bawah Akta Perlindungan Data Peribadi 2010, dengan menghantar e-mel kepada kami. Data diperoleh daripada anda dan akaun Google anda.
+
+App tidak meminta data peribadi sensitif. Dokumen yang anda pilih untuk dimuat naik mungkin mengandunginya. App ini tidak ditujukan kepada kanak-kanak di bawah 13 tahun.
+
+### Hubungi kami dan perubahan
+
+Dilmaz Motion, dilmazmotion@gmail.com. Sebarang perubahan akan disiarkan di halaman ini dengan tarikh berkuat kuasa baharu.
